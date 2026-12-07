@@ -9,7 +9,7 @@
 
 **Почувствуйте себя водителем рефрижератора.** ReeferDesk превращает прицеп-рефрижератор в живую холодильную установку. Вы сами включаете агрегат, выставляете температуру под груз, выбираете режим работы и заправляете бак агрегата. Плагин следит, чтобы груз доехал не испорченным. Забыли включить агрегат — повезёте брак.
 
-Плагин для **одиночной игры** в **Euro Truck Simulator 2** и **American Truck Simulator**. Работает в Windows (64 бит) и на Steam Deck через Proton. Версия **1.4.2** — общий номер с плагином [DriverDesk](https://github.com/aleksandrstaryi/driverdesk), чтобы версии не путались.
+Плагин для **одиночной игры** в **Euro Truck Simulator 2** и **American Truck Simulator**. Работает в Windows (64 бит) и на Steam Deck через Proton. Версия **1.4.3** — общий номер с плагином [DriverDesk](https://github.com/aleksandrstaryi/driverdesk), чтобы версии не путались.
 
 > Это не мод `.scs`, а плагин `.dll`. Его нельзя положить в Мастерскую Steam — только скачать здесь.
 
@@ -24,9 +24,10 @@
 - **Шкала на дисплее:** зелёная зона — диапазон груза, белая риска — уставка, точка — где сейчас кузов.
 - **Мини-окно** с температурой кузова в виде прибора (поверх игры, пока едете).
 - **Предупреждения** поверх игры: температура вне диапазона и снова в норме, осталось 20 л топлива, топливо кончилось, агрегат выключен при загруженном грузе, «тягач заправляется — можно заправить агрегат».
+- **Градусы как в игре:** если в настройках игры выбран Фаренгейт, пульт, мини-окно и температура груза показываются в °F, иначе в °C.
 - **Касания экрана** на Steam Deck.
 - **Связь со звуковым модом рефрижератора:** звук пуска, работы и остановки агрегата совпадает с тем, что показывает пульт (подробно — ниже).
-- **Уживается с DriverDesk:** окна двух плагинов не мешают друг другу, мини-окна открываются вместе, дата для погоды берётся из календаря DriverDesk. **Вместе они работают, только если у ReeferDesk и DriverDesk одинаковая версия** (например, обе 1.4.2). Обновляйте оба плагина сразу.
+- **Уживается с DriverDesk:** окна двух плагинов не мешают друг другу, мини-окна открываются вместе, дата для погоды берётся из календаря DriverDesk. **Вместе они работают, только если у ReeferDesk и DriverDesk одинаковая версия** (например, обе 1.4.3). Обновляйте оба плагина сразу.
 - **13 языков:** английский, русский, немецкий, французский, испанский, итальянский, польский, португальский, турецкий, чешский, нидерландский, румынский, венгерский. Язык выбирается сам по языку системы (на Steam Deck — по языку SteamOS); другой язык можно поставить в `ReeferDesk.ini`. Если языка системы нет в списке — английский.
 
 ### Установка
@@ -194,6 +195,7 @@ sound_mod = off
 | `mini_position` | `right` | мини-окно справа вверху или `left` (слева, под мини-окном DriverDesk) |
 | `mini_look` | (прибор) | `classic` — прежний простой вид мини-окна |
 | `language` | `auto` | `auto` — язык системы; или свой: `en`, `ru`, `de`, `fr`, `es`, `it`, `pl`, `pt`, `tr`, `cs`, `nl`, `ro`, `hu` |
+| `units` | `auto` | градусы: `auto` — как в настройках игры (Цельсий / Фаренгейт), `C` или `F` |
 | `sound_mod` | `on` | связь со звуковым модом рефа |
 | `sound_key` | `Minus` | клавиша «мигнуть дальним», если её не удалось прочитать из настроек игры (обычно плагин находит её сам) |
 | `reefer_key` | `J` | кнопка агрегата |
@@ -214,7 +216,7 @@ sound_mod = off
 
 **Feel like a reefer driver.** ReeferDesk turns a refrigerated trailer into a living refrigeration unit. You switch the unit on yourself, set the temperature for the cargo, choose the operating mode and refuel the unit's own tank. The plugin checks that the load arrives unspoiled. Forget to start the unit and you deliver damaged goods.
 
-A plugin for **single-player** **Euro Truck Simulator 2** and **American Truck Simulator**. Windows (64-bit), Steam Deck through Proton. Version **1.4.2** — the same number as the [DriverDesk](https://github.com/aleksandrstaryi/driverdesk) plugin.
+A plugin for **single-player** **Euro Truck Simulator 2** and **American Truck Simulator**. Windows (64-bit), Steam Deck through Proton. Version **1.4.3** — the same number as the [DriverDesk](https://github.com/aleksandrstaryi/driverdesk) plugin.
 
 > This is a `.dll` plugin, not an `.scs` mod, so it cannot be on the Steam Workshop — download it here.
 
@@ -229,9 +231,10 @@ A plugin for **single-player** **Euro Truck Simulator 2** and **American Truck S
 - **Scale on the display:** green zone — cargo range, white tick — setpoint, dot — current box temperature.
 - **Mini window** with the box temperature, styled as an instrument.
 - **On-screen notices:** out of range / back in range, 20 l left, out of fuel, unit off with cargo loaded, "truck is refuelling — you can refuel the reefer".
+- **Same units as the game:** if Fahrenheit is selected in the game settings, the panel, the mini window and the cargo temperature are shown in °F, otherwise in °C.
 - **Touch screen** on Steam Deck.
 - **Works with the reefer sound mod:** start, running and stop sounds match the panel (details below).
-- **Works alongside DriverDesk:** windows do not clash, mini windows open together, the date for the weather comes from the DriverDesk calendar. **They work together only if ReeferDesk and DriverDesk have the same version** (e.g. both 1.4.2). Update both plugins at the same time.
+- **Works alongside DriverDesk:** windows do not clash, mini windows open together, the date for the weather comes from the DriverDesk calendar. **They work together only if ReeferDesk and DriverDesk have the same version** (e.g. both 1.4.3). Update both plugins at the same time.
 - **13 languages:** English, Russian, German, French, Spanish, Italian, Polish, Portuguese, Turkish, Czech, Dutch, Romanian, Hungarian. The language follows your system language (on Steam Deck — the SteamOS language); you can set another one in `ReeferDesk.ini`. If your system language is not in the list, English is used.
 
 ### Installation
@@ -399,6 +402,7 @@ To start over, close the game and delete `ReeferDesk_data.ini` and `ReeferDesk_t
 | `mini_position` | `right` | mini window top right, or `left` (under the DriverDesk mini window) |
 | `mini_look` | (instrument) | `classic` — the old simple mini window |
 | `language` | `auto` | `auto` — system language; or one of `en`, `ru`, `de`, `fr`, `es`, `it`, `pl`, `pt`, `tr`, `cs`, `nl`, `ro`, `hu` |
+| `units` | `auto` | degrees: `auto` — as in the game settings (Celsius / Fahrenheit), `C` or `F` |
 | `sound_mod` | `on` | link with the reefer sound mod |
 | `sound_key` | `Minus` | "Flash high beam" key, used only if it cannot be read from the game settings (normally found automatically) |
 | `reefer_key` | `J` | unit button |
