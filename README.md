@@ -9,9 +9,11 @@
 
 **Почувствуйте себя водителем рефрижератора.** ReeferDesk превращает прицеп-рефрижератор в живую холодильную установку. Вы сами включаете агрегат, выставляете температуру под груз, выбираете режим работы и заправляете бак агрегата. Плагин следит, чтобы груз доехал не испорченным. Забыли включить агрегат — повезёте брак.
 
-Плагин для **одиночной игры** в **Euro Truck Simulator 2** и **American Truck Simulator**. Работает в Windows (64 бит) и на Steam Deck через Proton. Версия **1.4.3** — общий номер с плагином [DriverDesk](https://github.com/aleksandrstaryi/driverdesk), чтобы версии не путались.
+Плагин для **одиночной игры** в **Euro Truck Simulator 2** и **American Truck Simulator**. Работает в Windows (64 бит) и на Steam Deck через Proton. Версия **1.4.4** — общий номер с плагином [DriverDesk](https://github.com/aleksandrstaryi/driverdesk), чтобы версии не путались.
 
 > Это не мод `.scs`, а плагин `.dll`. Его нельзя положить в Мастерскую Steam — только скачать здесь.
+
+**Что нового в 1.4.4:** пульт работает с модом освещения Snowy Moon (и другими модами, которые кладут свой `dxgi.dll` в папку игры: ReShade, OptiScaler) — раньше окна плагина с ними не появлялись.
 
 ### Что умеет
 
@@ -216,9 +218,11 @@ sound_mod = off
 
 **Feel like a reefer driver.** ReeferDesk turns a refrigerated trailer into a living refrigeration unit. You switch the unit on yourself, set the temperature for the cargo, choose the operating mode and refuel the unit's own tank. The plugin checks that the load arrives unspoiled. Forget to start the unit and you deliver damaged goods.
 
-A plugin for **single-player** **Euro Truck Simulator 2** and **American Truck Simulator**. Windows (64-bit), Steam Deck through Proton. Version **1.4.3** — the same number as the [DriverDesk](https://github.com/aleksandrstaryi/driverdesk) plugin.
+A plugin for **single-player** **Euro Truck Simulator 2** and **American Truck Simulator**. Windows (64-bit), Steam Deck through Proton. Version **1.4.4** — the same number as the [DriverDesk](https://github.com/aleksandrstaryi/driverdesk) plugin.
 
 > This is a `.dll` plugin, not an `.scs` mod, so it cannot be on the Steam Workshop — download it here.
+
+**New in 1.4.4:** the panel works with the Snowy Moon lighting mod (and other mods that put their own `dxgi.dll` in the game folder: ReShade, OptiScaler) — before, the plugin windows did not show with them.
 
 ### Features
 
